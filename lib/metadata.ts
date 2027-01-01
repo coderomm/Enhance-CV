@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const baseMetadata: Metadata = {
-    metadataBase: new URL("https://enhancecv.omsharma.xyz"),
+    metadataBase: new URL("https://enhancecv.omsharma.tech"),
     title: {
         default: "Enhance CV | Resume Builder Prototype",
         template: "%s | Enhance CV",
@@ -23,7 +23,7 @@ export const baseMetadata: Metadata = {
     openGraph: {
         type: "website",
         locale: "en_US",
-        url: "https://enhancecv.omsharma.xyz",
+        url: "https://enhancecv.omsharma.tech",
         title: "Enhance CV — Build Better Resumes, Effortlessly",
         description:
             "Create beautiful, customizable resumes with Enhance CV. Currently under development as a prototype.",
@@ -65,7 +65,7 @@ export const baseMetadata: Metadata = {
     },
 
     alternates: {
-        canonical: "https://enhancecv.omsharma.xyz",
+        canonical: "https://enhancecv.omsharma.tech",
     },
 
     icons: {
@@ -87,7 +87,7 @@ export const jsonLdSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "Enhance CV",
-    url: "https://enhancecv.omsharma.xyz",
+    url: "https://enhancecv.omsharma.tech",
     description:
         "Customizable and modern resume builder built with React and Redux Toolkit. Currently a prototype project.",
     applicationCategory: "Productivity",
